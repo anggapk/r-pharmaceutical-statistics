@@ -1,0 +1,10 @@
+R for Pharmaceutical Statistics
+Workshop Nasional Pusdi PSF Unpad | 17 Desember 2026
+
+1. Ekstrak seluruh ZIP dalam satu folder.
+2. Buka index.html menggunakan Chrome, Safari, Firefox, atau Edge.
+3. Pilih modul dari menu kiri. Kalkulator bekerja di browser, bukan menjalankan runtime R.
+4. Gunakan "Salin kode" atau unduh PPTX, skrip .R, dan dataset CSV melalui menu Materi & skrip untuk praktik di RStudio.
+5. Progres belajar tersimpan pada browser/perangkat yang sama jika penyimpanan lokal tersedia.
+6. Tautan referensi eksternal memerlukan akses internet.
+7. Data dan target simulasi bukan hasil eksperimen, spesifikasi produk, atau bukti bioekuivalensi.

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102f3b"><title>R for Pharmaceutical Statistics | Pusdi PSF Unpad</title>
+<meta name="description" content="Portal belajar interaktif R untuk statistika farmasetika, optimasi formulasi dan evaluasi in vitro rilis.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><span class="brand-mark">R<span>+</span></span><div><strong>Pharma<span class="brand-light">Stats</span></strong><small>Pusdi PSF Unpad</small></div></div>
+  <nav aria-label="Navigasi workshop">
+    <button class="nav active" data-page="home"><span class="nav-icon">⌂</span> Beranda</button>
+    <div class="nav-label">Modul pembelajaran</div>
+    <button class="nav" data-page="r"><span class="nav-icon">⌘</span> Mengenal R <span class="done" data-done="r"></span></button>
+    <button class="nav" data-page="stats"><span class="nav-icon">▥</span> Statistika <span class="done" data-done="stats"></span></button>
+    <button class="nav" data-page="opt"><span class="nav-icon">◉</span> Optimasi formulasi <span class="done" data-done="opt"></span></button>
+    <button class="nav" data-page="release"><span class="nav-icon">∿</span> Evaluasi rilis <span class="done" data-done="release"></span></button>
+    <div class="nav-label">Praktikum</div>
+    <button class="nav" data-page="quiz"><span class="nav-icon">✓</span> Kuis pengetahuan</button>
+    <button class="nav" data-page="resources"><span class="nav-icon">↓</span> Materi & skrip</button>
+  </nav>
+  <div class="sidebar-bottom"><div class="progress-top"><span>Progres belajar</span><strong id="progressLabel">0/4</strong></div><div class="progress-track"><div id="progressBar"></div></div><small>Progres tersimpan di perangkat ini.</small></div>
+</aside>
+<div class="layout">
+<header class="topbar"><button class="menu" id="menuBtn" aria-label="Buka navigasi" aria-expanded="false">☰</button><div class="breadcrumb">Workshop Nasional <span>/</span> <strong id="crumb">Beranda</strong></div><span class="date">17 Desember 2026</span></header>
+<main id="main" tabindex="-1">
+<section class="page active" data-section="home">
+<div class="hero">
+  <div class="hero-content"><p class="eyebrow">WORKSHOP NASIONAL · PUSDI PSF UNPAD</p><h1>R for Pharmaceutical<br>Statistics</h1><p class="hero-sub">Belajar statistika dengan R, dari data farmasetika hingga keputusan optimasi formulasi dan evaluasi in vitro rilis.</p><div class="hero-actions"><button class="primary" data-go="r">Mulai belajar</button><button class="secondary inverse" data-go="resources">Unduh materi</button></div><div class="speaker"><span>apt. Angga Prawira Kautsar, M.A.R.S.</span><small>Fakultas Farmasi, Universitas Padjadjaran</small></div></div>
+ <div class="hero-image" role="img" aria-label="Ilustrasi komputer dan tablet di laboratorium farmasi"></div>
+</div>
+<div class="section-heading"><div><p class="eyebrow accent">KURIKULUM</p><h2>Jalur pembelajaran</h2></div><button class="textbutton" data-go="resources">Lihat materi pendamping</button></div>
+<div class="modules">
+<button class="module" data-go="r"><div class="module-icon"><span>R</span></div><div><span class="tag">Dasar</span><h3>Mengenal R & RStudio</h3><p>Instalasi, sintaks, objek, pengolahan data.</p></div><span class="module-open">Buka modul</span></button>
+<button class="module" data-go="stats"><div class="module-icon bars"><i></i><i></i><i></i><i></i></div><div><span class="tag">Deskriptif & inferensial</span><h3>Statistika farmasetika</h3><p>Eksplorasi data, estimasi efek, uji statistik.</p></div><span class="module-open">Buka modul</span></button>
+<button class="module" data-go="opt"><div class="module-icon contour"><i></i><i></i><i></i></div><div><span class="tag">Simulasi interaktif</span><h3>Optimasi formulasi</h3><p>RSM, respons prediksi, desirability.</p></div><span class="module-open">Buka modul</span></button>
+<button class="module" data-go="release"><div class="module-icon waves">∿</div><div><span class="tag">Simulasi interaktif</span><h3>Evaluasi in vitro rilis</h3><p>Kinetika dan perbandingan profil f₂.</p></div><span class="module-open">Buka modul</span></button>
+</div>
+<div class="callout home-note"><div><h3>Pelajari dengan data simulasi, bukan data produk aktual.</h3><p>Coba perhitungan di browser, pelajari kode R yang setara, kemudian ulangi analisis di RStudio. Simulasi ini untuk tujuan pembelajaran.</p></div><button class="secondary" data-go="quiz">Uji pemahaman</button></div>
+</section>
+<section class="page" data-section="r">
+<div class="page-intro"><p class="eyebrow accent">PART I · DASAR R</p><h1>Mengenal R & RStudio</h1><p>Siapkan lingkungan kerja dan tulis skrip yang dapat digunakan kembali.</p></div>
+<div class="two-col"><article class="panel"><h2>R, RStudio, dan package</h2><dl class="definition"><dt>R</dt><dd>Bahasa dan lingkungan komputasi statistik.</dd><dt>RStudio</dt><dd>IDE yang menyediakan Source, Console, Environment, serta Plots dan Help.</dd><dt>Package</dt><dd>Kumpulan fungsi dan dokumentasi, misalnya stats atau ggplot2.</dd></dl></article><article class="panel"><h2>Mulai dari instalasi</h2><ol class="steps"><li>Unduh R dari <a href="https://cran.r-project.org/" target="_blank" rel="noopener">CRAN</a>.</li><li>Unduh <a href="https://posit.co/downloads/" target="_blank" rel="noopener">RStudio Desktop</a>.</li><li>Buat R Script pada menu File &gt; New File.</li><li>Jalankan perintah dari Source atau Console.</li></ol></article></div>
+<article class="panel"><h2>Praktik sintaks dasar</h2><p>Salin kode di bawah ke RStudio. Untuk contoh ini, Anda juga dapat menjalankan simulasi perhitungan langsung.</p><div class="two-col inner"><div class="code-block"><div class="code-header"><span>R SCRIPT</span><button class="copy" data-copy="rBasics">Salin kode</button></div><pre id="rBasics">x &lt;- c(5, 7, 9)
+mean(x)
+sd(x)
+length(x)
+x[2]</pre></div><div class="mini-output"><h3>Output simulasi</h3><div id="basicOutput" class="terminal">Klik tombol di bawah untuk melihat hasil.</div><button class="primary" id="runBasics">Jalankan contoh</button></div></div></article>
+<article class="panel"><h2>Tipe data dan impor</h2><div class="table-wrap"><table><thead><tr><th>Struktur</th><th>Contoh farmasi</th><th>Sintaks</th></tr></thead><tbody><tr><td>numeric</td><td>Waktu hancur (menit)</td><td><code>c(7.1, 8.2, 9.3)</code></td></tr><tr><td>character</td><td>Kode batch</td><td><code>c("B01", "B02")</code></td></tr><tr><td>factor</td><td>Formula A, B, C</td><td><code>factor(c("A","B","C"))</code></td></tr><tr><td>data.frame</td><td>Data eksperimen</td><td><code>data.frame(x, y)</code></td></tr></tbody></table></div><div class="code-block compact"><div class="code-header"><span>R SCRIPT</span><button class="copy" data-copy="rImport">Salin kode</button></div><pre id="rImport">d &lt;- read.csv("data_tablet.csv")
+str(d)
+summary(d)
+colSums(is.na(d))
+anyDuplicated(d$batch)</pre></div><p class="muted">Unduh data latihan melalui halaman Materi & skrip, lalu tempatkan di direktori proyek R.</p></article>
+<div class="module-footer"><button class="secondary complete" data-complete="r">Tandai selesai</button><button class="primary" data-go="stats">Lanjut ke Statistika</button></div>
+</section>
+<section class="page" data-section="stats">
+<div class="page-intro"><p class="eyebrow accent">PART I · STATISTIKA</p><h1>Statistika farmasetika</h1><p>Ringkas data, bandingkan variasi, dan pilih uji berdasarkan desain penelitian.</p></div>
+<div class="section-heading"><div><h2>Laboratorium statistik deskriptif</h2><p class="muted">Data simulasi waktu hancur tablet per batch (menit).</p></div><button class="secondary" id="resetStats">Reset data</button></div>
+<div class="workbench"><article class="panel controls"><h3>Masukkan pengamatan</h3><p class="muted">Pisahkan nilai dengan koma atau spasi; gunakan titik desimal. Minimal 2 nilai per kelompok.</p><label for="statA">Formula A</label><textarea id="statA" rows="2">6.8, 7.2, 7.5, 7.1, 6.9, 7.6, 7.0, 7.4</textarea><label for="statB">Formula B</label><textarea id="statB" rows="2">8.1, 8.7, 8.2, 8.9, 8.4, 8.6, 8.0, 8.5</textarea><label for="statC">Formula C</label><textarea id="statC" rows="2">9.0, 9.6, 9.3, 9.8, 9.1, 9.7, 9.4, 9.2</textarea><button id="calcStats" class="primary full">Hitung statistik</button><div class="error" id="statError" role="alert"></div></article><article class="panel result-panel"><h3>Distribusi pengamatan per formula</h3><p class="muted">Titik = nilai, garis = rerata, rentang garis = min–maks.</p><canvas id="statsChart" height="260" aria-label="Plot nilai waktu hancur per formula" role="img"></canvas><div class="table-wrap"><table><thead><tr><th>Formula</th><th>n</th><th>Mean</th><th>SD</th><th>Median</th></tr></thead><tbody id="statResults"></tbody></table></div><p id="statInsight" class="insight" aria-live="polite"></p></article></div>
+<div class="code-block"><div class="code-header"><span>KODE R SETARA</span><button class="copy" data-copy="statsCode">Salin kode</button></div><pre id="statsCode"></pre></div>
+<article class="panel"><h2>Metode uji statistik: pilih sesuai desain</h2><div class="table-wrap"><table><thead><tr><th>Pertanyaan</th><th>Desain</th><th>Fungsi R</th></tr></thead><tbody><tr><td>Bandingkan 2 rerata</td><td>2 kelompok independen, numerik</td><td><code>t.test()</code> Welch</td></tr><tr><td>Pre–post</td><td>Berpasangan, numerik</td><td><code>t.test(..., paired=TRUE)</code></td></tr><tr><td>Bandingkan ≥3 rerata</td><td>Kelompok independen</td><td><code>aov()</code> atau <code>oneway.test()</code></td></tr><tr><td>Asosiasi numerik</td><td>Dua variabel numerik</td><td><code>cor.test()</code>, <code>lm()</code></td></tr><tr><td>Bandingkan proporsi</td><td>Data kategorik</td><td><code>chisq.test()</code>, <code>fisher.test()</code></td></tr></tbody></table></div><p class="muted">Periksa independensi dan asumsi model, lalu laporkan estimasi efek, interval kepercayaan, serta p-value. Signifikansi statistik belum tentu relevan secara farmasetika.</p></article>
+<div class="module-footer"><button class="secondary complete" data-complete="stats">Tandai selesai</button><button class="primary" data-go="opt">Lanjut ke Optimasi</button></div>
+</section>
+<section class="page" data-section="opt">
+<div class="page-intro"><p class="eyebrow accent">PART II · OPTIMASI FORMULASI</p><h1>Response Surface Methodology</h1><p>Eksplorasi prediksi model kuadratik untuk tablet matriks HPMC dengan dua faktor.</p></div>
+<div class="callout"><div><strong>Studi kasus simulasi</strong><p>Desain faktorial 3² dengan replikasi titik tengah. HPMC 15–25% dan gaya tekan 6–10 kN. Target Q1 = 30%, sedangkan Q8 dimaksimalkan dari 85% menuju 95%. Target hanya untuk demonstrasi.</p></div></div>
+<div class="workbench"><article class="panel controls"><h3>Atur faktor formulasi</h3><label for="hpmc">HPMC (% b/b) <output id="hpmcVal">20,00</output></label><input type="range" min="15" max="25" step=".05" value="20" id="hpmc"><div class="range-label"><span>15</span><span>25</span></div><label for="force">Gaya tekan (kN) <output id="forceVal">8,00</output></label><input type="range" min="6" max="10" step=".02" value="8" id="force"><div class="range-label"><span>6</span><span>10</span></div><button id="findOpt" class="primary full">Cari kandidat optimum</button><button id="resetOpt" class="secondary full">Kembali ke titik tengah</button><p class="muted">Kandidat dipilih dari grid dalam rentang desain. Validasi dengan batch konfirmasi.</p></article><article class="panel result-panel"><h3>Prediksi respons</h3><div class="metric-grid"><div class="metric"><small>Q1 (1 jam)</small><strong id="q1">–</strong><span>Target 30%</span></div><div class="metric"><small>Q8 (8 jam)</small><strong id="q8">–</strong><span>Maksimalkan</span></div><div class="metric"><small>Desirability</small><strong id="desir">–</strong><span>Skala 0–1</span></div></div><canvas id="heatChart" height="290" aria-label="Peta desirability terhadap kadar HPMC dan gaya tekan" role="img"></canvas><p id="optInsight" class="insight" aria-live="polite"></p></article></div>
+<div class="code-block"><div class="code-header"><span>R SCRIPT · PREDIKSI</span><button class="copy" data-copy="optCode">Salin kode</button></div><pre id="optCode"></pre></div>
+<article class="panel"><h2>Bagaimana skor desirability dihitung?</h2><div class="two-col inner"><div><h3>Target rilis awal (Q1)</h3><p><code>d1 = max(0, 1 - |Q1 - 30|/5)</code></p><p>Semakin dekat 30%, semakin tinggi skor.</p></div><div><h3>Rilis akhir (Q8)</h3><p><code>d8 = min(1, max(0, (Q8 - 85)/10))</code></p><p>Skor meningkat saat Q8 mendekati 95%.</p></div></div><p class="insight">Desirability gabungan = √(d1 × d8). Hasil prediksi belum merupakan bukti mutu formulasi.</p></article>
+<div class="module-footer"><button class="secondary complete" data-complete="opt">Tandai selesai</button><button class="primary" data-go="release">Lanjut ke Evaluasi Rilis</button></div>
+</section>
+<section class="page" data-section="release">
+<div class="page-intro"><p class="eyebrow accent">PART II · EVALUASI IN VITRO RILIS</p><h1>Profil rilis dan faktor kemiripan</h1><p>Bandingkan profil disolusi pada titik waktu yang sama dan pahami syarat interpretasi faktor f₂.</p></div>
+<div class="section-heading"><div><h2>Kalkulator f₂</h2><p class="muted">Contoh terpisah tablet immediate release. Data rerata simulasi.</p></div><button class="secondary" id="resetF2">Reset profil</button></div>
+<div class="workbench"><article class="panel controls"><h3>Data profil (%)</h3><p class="muted">Masukkan nilai dengan koma/spasi; titik desimal. Waktu positif dan meningkat.</p><label for="times">Waktu (menit)</label><textarea id="times" rows="2">5, 10, 15, 20, 30, 45</textarea><label for="ref">Referensi (R)</label><textarea id="ref" rows="2">20, 40, 58, 73, 88, 96</textarea><label for="test">Uji (T)</label><textarea id="test" rows="2">18, 37, 55, 69, 86, 95</textarea><button id="calcF2" class="primary full">Hitung f₂</button><div id="f2Error" class="error" role="alert"></div></article><article class="panel result-panel"><h3>Profil rerata terdisolusi</h3><div class="metric-grid f2-metrics"><div class="metric"><small>Faktor f₂</small><strong id="f2Val">–</strong><span id="f2Round">–</span></div><div class="metric"><small>Titik waktu digunakan</small><strong id="f2N">–</strong><span id="f2Time">–</span></div></div><canvas id="releaseChart" height="260" role="img" aria-label="Grafik profil disolusi referensi dan uji"></canvas><p id="f2Insight" class="insight" aria-live="polite"></p></article></div>
+<div class="code-block"><div class="code-header"><span>KODE R SETARA</span><button class="copy" data-copy="f2Code">Salin kode</button></div><pre id="f2Code"></pre></div>
+<article class="panel"><h2>Model kinetika rilis</h2><p>Model pelepasan menggambarkan pola berbeda. Pilih model menggunakan skala respons konsisten, residual, AIC/RMSE, dan plausibilitas farmasetika.</p><div class="table-wrap"><table><thead><tr><th>Model</th><th>Persamaan</th><th>Makna</th></tr></thead><tbody><tr><td>Zero order</td><td>Q = k₀t</td><td>Rilis konstan terhadap waktu</td></tr><tr><td>First order</td><td>Q = 100(1 − e⁻ᵏᵗ)</td><td>Pendekatan menuju pelepasan maksimum</td></tr><tr><td>Higuchi</td><td>Q = kₕ√t</td><td>Pola sebanding akar waktu</td></tr><tr><td>Korsmeyer–Peppas</td><td>Q/100 = ktⁿ</td><td>Eksplorasi fase awal, bergantung geometri</td></tr></tbody></table></div><p class="muted">Skrip Part II memuat perhitungan kinetika pada profil simulasi. Nilai f₂ dari rerata saja tidak membuktikan bioekuivalensi. Periksa metode, 12 unit per produk, variasi antarunit, waktu sampling, dan kriteria regulatori yang berlaku.</p></article>
+<div class="module-footer"><button class="secondary complete" data-complete="release">Tandai selesai</button><button class="primary" data-go="quiz">Lanjut ke Kuis</button></div>
+</section>
+<section class="page" data-section="quiz">
+<div class="page-intro"><p class="eyebrow accent">PRAKTIKUM · EVALUASI PEMAHAMAN</p><h1>Kuis pengetahuan</h1><p>Jawab pertanyaan singkat untuk menguji konsep utama dari keempat modul.</p></div>
+<div id="quizArea" class="quiz-area"></div><div class="quiz-actions"><button class="primary" id="submitQuiz">Periksa jawaban</button><button class="secondary" id="resetQuiz">Ulangi kuis</button><p id="quizScore" class="quiz-score" aria-live="polite"></p></div>
+</section>
+<section class="page" data-section="resources">
+<div class="page-intro"><p class="eyebrow accent">PRAKTIKUM · SUMBER BELAJAR</p><h1>Materi & skrip R</h1><p>Unduh materi workshop untuk belajar mandiri dan praktik di RStudio.</p></div>
+<div class="resource-list">
+<a class="resource" href="materi/01-pengenalan-r.pptx" download><span class="file-icon ppt">PPT</span><div><h3>Mengenal Aplikasi R dalam Pemanfaatan Statistika</h3><p>Part I · 22 slide · PowerPoint</p></div><span class="download">Unduh PPTX</span></a>
+<a class="resource" href="materi/02-optimasi-rilis.pptx" download><span class="file-icon ppt">PPT</span><div><h3>Mendalami Aplikasi R-Software dalam Optimasi Formulasi dan Evaluasi In Vitro Rilis</h3><p>Part II · 36 slide · PowerPoint</p></div><span class="download">Unduh PPTX</span></a>
+<a class="resource" href="materi/praktikum-dasar.R" download><span class="file-icon r">R</span><div><h3>Praktikum dasar statistik di R</h3><p>Part I · Skrip simulasi tablet (base R)</p></div><span class="download">Unduh .R</span></a>
+<a class="resource" href="materi/praktikum-optimasi-rilis.R" download><span class="file-icon r">R</span><div><h3>Praktikum optimasi formulasi dan evaluasi rilis</h3><p>Part II · RSM, desirability, kinetika, f₂</p></div><span class="download">Unduh .R</span></a>
+<a class="resource" href="materi/data_tablet.csv" download><span class="file-icon csv">CSV</span><div><h3>Data simulasi tiga formula tablet</h3><p>24 batch · Dataset latihan Part I</p></div><span class="download">Unduh CSV</span></a>
+</div>
+<article class="panel"><h2>Dokumentasi & referensi</h2><ul class="refs"><li><a href="https://cran.r-project.org/doc/manuals/r-release/R-intro.html" target="_blank" rel="noopener">R Core Team — An Introduction to R</a></li><li><a href="https://docs.posit.co/ide/user/index.html" target="_blank" rel="noopener">Posit — RStudio IDE User Guide</a></li><li><a href="https://doi.org/10.18637/jss.v032.i07" target="_blank" rel="noopener">Lenth, 2009 — Response-Surface Methods in R Using rsm</a></li><li><a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/dissolution-testing-immediate-release-solid-oral-dosage-forms" target="_blank" rel="noopener">FDA — Dissolution Testing of Immediate Release Solid Oral Dosage Forms</a></li><li><a href="https://www.ema.europa.eu/en/human-regulatory-overview/research-development/scientific-guidelines/clinical-pharmacology-pharmacokinetics-guidelines/clinical-pharmacology-pharmacokinetics-questions-answers" target="_blank" rel="noopener">EMA — Clinical pharmacology & pharmacokinetics Q&A</a></li></ul></article>
+</section>
+<footer class="footer"><span>Pusdi PSF Unpad · Workshop Nasional 2026</span><span>Materi edukasi · Data simulasi</span></footer>
+</main>
+</div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
